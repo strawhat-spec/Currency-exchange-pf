@@ -1,0 +1,10 @@
+Currency Exchange Report - Group 12
+------------------------------------
+USD Rate: 282.0
+EUR Rate: 300.0
+PKR Rate: 1.0
+Total Records: 32
+Total Net PKR: 1584000.0
+Average Net PKR: 49500.0
+Highest Net PKR: 96000.0
+Lowest Net PKR: 3000.0
